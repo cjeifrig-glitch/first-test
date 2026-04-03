@@ -203,6 +203,7 @@ document.getElementById('add-show-btn').addEventListener('click', () => {
     rating: document.getElementById('show-rating').value,
   });
   document.getElementById('show-title').value = '';
+  document.getElementById('show-status').value = 'watching';
   document.getElementById('show-episodes').value = '';
   document.getElementById('show-rating').value = '';
   render();
